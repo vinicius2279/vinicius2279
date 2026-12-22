@@ -4,8 +4,7 @@
 Sou estudante de ciência da computação com foco em análise e manipulação de dados, desenvolvimento de software, modelos estatísticos e ciência de dados em geral. Seja bem-vindo!
 
 
-## Tecnologias e Ferramentas
-
+## Linguagens e Tecnologias
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40"/>
@@ -20,11 +19,15 @@ Sou estudante de ciência da computação com foco em análise e manipulação d
   &nbsp;  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40"/>
   &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="40"/>
+  &nbsp;     
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
   &nbsp;
    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40"/>
   &nbsp;
-  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40"/>  
+  &nbsp;
+ 
     
 </p>
 
